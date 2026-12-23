@@ -1,0 +1,8 @@
+{
+  "name": "jianzuo-office",
+  "displayName": "简作 Office",
+  "version": "1.0.0",
+  "description": "通过本地 MCP 创建、读取、编辑和保存简作 Office 文档。",
+  "author": { "name": "Jianzuo" },
+  "keywords": ["qoder-plugin", "office", "document", "mcp"]
+}

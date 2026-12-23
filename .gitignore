@@ -1,0 +1,13 @@
+node_modules/
+dist/
+release/
+release-v*/
+test-artifacts/
+config/
+@AutomationLog.txt
+*.log
+*.zip
+.env
+.env.*
+.DS_Store
+Thumbs.db
