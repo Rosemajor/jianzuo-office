@@ -49,6 +49,11 @@
 - 文档能力依赖开源库：`docx`、`exceljs`、`@e965/xlsx`、`pptxgenjs`、`pdf-lib`、`pdfjs-dist`、`mammoth`、`marked`、`turndown`、`jszip`、`dompurify` 等
 - 本地 MCP 服务基于 `@modelcontextprotocol/sdk`
 
+## 下载安装
+
+- 编译好的 Windows x64 版本发布在 [Releases](../../releases/latest)：安装包（Setup，NSIS）、便携版（zip）与 Qoder 插件。
+- 便携版解压后直接运行 `简作 Office.exe`；安装包未做代码签名，首次运行可能出现 Windows SmartScreen 提示。
+
 ## 快速开始
 
 环境要求：Windows 10/11 x64、Node.js 20+、npm。
