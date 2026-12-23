@@ -5,6 +5,18 @@
 
 当前版本：1.0.0（MIT 开源协议）。
 
+## 应用截图
+
+以下截图均使用内置的虚构示例数据，不代表任何真实文档。
+
+| 工作台 | 文字 |
+| --- | --- |
+| ![工作台](docs/screenshots/01-home.png) | ![文字文档](docs/screenshots/02-writer.png) |
+| **表格** | **演示** |
+| ![电子表格](docs/screenshots/03-sheet.png) | ![演示文稿](docs/screenshots/04-slides.png) |
+| **PDF 阅读** | **Markdown** |
+| ![PDF 阅读](docs/screenshots/05-pdf.png) | ![Markdown](docs/screenshots/06-markdown.png) |
+
 ## 功能特性
 
 ### 文字（Writer）
